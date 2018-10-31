@@ -1,1 +1,1 @@
-![bomba](https://github.com/DAM1mag1990/PracticaBuscaminas-BASE18-19/blob/master/Bomba.jpg)![bomba]
+![bomba](https://github.com/DAM1mag1990/PracticaBuscaminas-BASE18-19/blob/master/Bomba.jpg)
